@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-26T11:44:53Z",
+ "updated_at": "2026-12-27T11:51:34Z",
  "entries": {
   "aardappel-goose": {
    "url": "https://github.com/aardappel/goose",
@@ -412,15 +412,17 @@
   },
   "josephheinz-goose-blob": {
    "url": "https://github.com/josephheinz/goose-blob",
-   "status": "pending",
-   "requested_at": "2026-12-26T11:44:46Z",
-   "checked_at": "2026-12-26T11:44:46Z"
+   "status": "archived",
+   "snapshot": "51cee61ae5d3e20c9935a7e567eff73af572f235",
+   "last_visit": "2026-12-26T11:44:53Z",
+   "checked_at": "2026-12-27T11:51:16Z"
   },
   "josephheinz-goose-image": {
    "url": "https://github.com/josephheinz/goose-image",
-   "status": "pending",
-   "requested_at": "2026-12-26T11:44:47Z",
-   "checked_at": "2026-12-26T11:44:47Z"
+   "status": "archived",
+   "snapshot": "1cae6c9bf90065ab230f17f8bd9559c7dbe49e3a",
+   "last_visit": "2026-12-26T11:44:53Z",
+   "checked_at": "2026-12-27T11:51:17Z"
   },
   "josephheinz-goose-net": {
    "url": "https://github.com/josephheinz/goose-net",
@@ -438,15 +440,17 @@
   },
   "josephheinz-goose-sqlite": {
    "url": "https://github.com/josephheinz/goose-sqlite",
-   "status": "pending",
-   "requested_at": "2026-12-26T11:44:48Z",
-   "checked_at": "2026-12-26T11:44:48Z"
+   "status": "archived",
+   "snapshot": "52d520734aa1c82bb7e79f5b96ff5df48f753d9f",
+   "last_visit": "2026-12-26T11:44:53Z",
+   "checked_at": "2026-12-27T11:51:17Z"
   },
   "josephheinz-goose-unicode": {
    "url": "https://github.com/josephheinz/goose-unicode",
-   "status": "pending",
-   "requested_at": "2026-12-26T11:44:49Z",
-   "checked_at": "2026-12-26T11:44:49Z"
+   "status": "archived",
+   "snapshot": "a09b1ddc6cd0c8b8966108e2c68c96184b174e0d",
+   "last_visit": "2026-12-26T11:44:53Z",
+   "checked_at": "2026-12-27T11:51:18Z"
   },
   "josephheinz-gweb": {
    "url": "https://github.com/josephheinz/gweb",
@@ -510,9 +514,10 @@
   },
   "kaitk-goose-template": {
    "url": "https://github.com/kaitk/goose-template",
-   "status": "pending",
-   "requested_at": "2026-12-26T11:44:50Z",
-   "checked_at": "2026-12-26T11:44:50Z"
+   "status": "archived",
+   "snapshot": "c580e92da9fb2d31d2b9d5bca0cc490063694801",
+   "last_visit": "2026-12-26T11:44:55Z",
+   "checked_at": "2026-12-27T11:51:18Z"
   },
   "kaitk-goose-tls": {
    "url": "https://github.com/kaitk/goose-tls",
@@ -635,15 +640,17 @@
   },
   "macho0x-goose-ethereum": {
    "url": "https://github.com/Macho0x/goose-ethereum",
-   "status": "pending",
-   "requested_at": "2026-12-26T11:44:51Z",
-   "checked_at": "2026-12-26T11:44:51Z"
+   "status": "archived",
+   "snapshot": "bd5656713e55fefffe06f137885463992de99345",
+   "last_visit": "2026-12-26T11:44:56Z",
+   "checked_at": "2026-12-27T11:51:19Z"
   },
   "macho0x-goose-hyperliquid": {
    "url": "https://github.com/Macho0x/goose-hyperliquid",
-   "status": "pending",
-   "requested_at": "2026-12-26T11:44:52Z",
-   "checked_at": "2026-12-26T11:44:52Z"
+   "status": "archived",
+   "snapshot": "014740bae84ee3087c5365bc204240e6f6964080",
+   "last_visit": "2026-12-26T11:45:03Z",
+   "checked_at": "2026-12-27T11:51:20Z"
   },
   "macho0x-goose-logger": {
    "url": "https://github.com/Macho0x/goose-logger",
@@ -652,12 +659,47 @@
    "last_visit": "2026-12-21T13:09:31Z",
    "checked_at": "2026-12-22T12:46:02Z"
   },
+  "macho0x-goose-msgpack": {
+   "url": "https://github.com/Macho0x/goose-msgpack",
+   "status": "archived",
+   "snapshot": "918a434a1520b9ca59c1cbcc8d12563585f48ddc",
+   "last_visit": "2026-12-26T11:46:44Z",
+   "checked_at": "2026-12-27T11:51:20Z"
+  },
+  "macho0x-goose-signature": {
+   "url": "https://github.com/Macho0x/goose-signature",
+   "status": "archived",
+   "snapshot": "2259dad20de803ee5537924f2b0d6da977b5d4f1",
+   "last_visit": "2026-12-26T11:46:44Z",
+   "checked_at": "2026-12-27T11:51:21Z"
+  },
+  "macho0x-goose-toml": {
+   "url": "https://github.com/Macho0x/goose-toml",
+   "status": "archived",
+   "snapshot": "937ff2b54f12b0f439a9cb4b087aaf81bf4dc138",
+   "last_visit": "2026-12-26T11:46:44Z",
+   "checked_at": "2026-12-27T11:51:21Z"
+  },
   "macho0x-goose-uuid": {
    "url": "https://github.com/Macho0x/goose-uuid",
    "status": "archived",
    "snapshot": "fc2cbc72a396b17af11d3a9a03667c9a9deda36a",
    "last_visit": "2026-12-21T13:09:34Z",
    "checked_at": "2026-12-22T12:46:02Z"
+  },
+  "mackenziebowes-goose-unixd": {
+   "url": "https://github.com/mackenziebowes/goose-unixd",
+   "status": "archived",
+   "snapshot": "9d100fee24fbfc748bc5c0bf8bdebdc76798c270",
+   "last_visit": "2026-12-26T11:46:44Z",
+   "checked_at": "2026-12-27T11:51:22Z"
+  },
+  "mas-bandwidth-serialize-goose": {
+   "url": "https://github.com/mas-bandwidth/serialize.goose",
+   "status": "archived",
+   "snapshot": "2bc74b3777126c47e08cd96c0676394653973e7c",
+   "last_visit": "2026-12-26T11:46:44Z",
+   "checked_at": "2026-12-27T11:51:23Z"
   },
   "mg3994-ideatoapp": {
    "url": "https://github.com/mg3994/ideatoapp",
@@ -679,12 +721,32 @@
    "checked_at": "2026-12-22T12:46:03Z",
    "refresh_requested_at": "2026-12-22T12:46:03Z"
   },
+  "nurysso-terence": {
+   "url": "https://github.com/Nurysso/terence",
+   "status": "archived",
+   "snapshot": "2064e739b2057a98383a19215ce8974169d8be2c",
+   "last_visit": "2026-12-26T11:46:45Z",
+   "checked_at": "2026-12-27T11:51:23Z"
+  },
   "paulosuzart-gooseneck": {
    "url": "https://github.com/paulosuzart/gooseneck",
    "status": "archived",
    "snapshot": "9e0bf5fc1a1073aa0f5458c3169bed71533a5b05",
    "last_visit": "2026-12-19T10:52:03Z",
    "checked_at": "2026-12-20T10:53:20Z"
+  },
+  "rekanalar-goose-ansi": {
+   "url": "https://github.com/rekanalar/goose-ansi",
+   "status": "archived",
+   "snapshot": "85c1e853cc21459a6d1f9257f59e6512cfc850f1",
+   "last_visit": "2026-12-26T11:46:44Z",
+   "checked_at": "2026-12-27T11:51:24Z"
+  },
+  "rekanalar-goose-bank-statement": {
+   "url": "https://github.com/rekanalar/goose-bank-statement",
+   "status": "pending",
+   "requested_at": "2026-12-27T11:51:24Z",
+   "checked_at": "2026-12-27T11:51:24Z"
   },
   "rekanalar-goose-cbor": {
    "url": "https://github.com/rekanalar/goose-cbor",
@@ -693,12 +755,48 @@
    "last_visit": "2026-12-22T12:46:12Z",
    "checked_at": "2026-12-23T12:22:57Z"
   },
+  "rekanalar-goose-diff": {
+   "url": "https://github.com/rekanalar/goose-diff",
+   "status": "pending",
+   "requested_at": "2026-12-27T11:51:26Z",
+   "checked_at": "2026-12-27T11:51:26Z"
+  },
+  "rekanalar-goose-encoding": {
+   "url": "https://github.com/rekanalar/goose-encoding",
+   "status": "pending",
+   "requested_at": "2026-12-27T11:51:27Z",
+   "checked_at": "2026-12-27T11:51:27Z"
+  },
+  "rekanalar-goose-finance": {
+   "url": "https://github.com/rekanalar/goose-finance",
+   "status": "pending",
+   "requested_at": "2026-12-27T11:51:28Z",
+   "checked_at": "2026-12-27T11:51:28Z"
+  },
+  "rekanalar-goose-fix": {
+   "url": "https://github.com/rekanalar/goose-fix",
+   "status": "pending",
+   "requested_at": "2026-12-27T11:51:30Z",
+   "checked_at": "2026-12-27T11:51:30Z"
+  },
   "rekanalar-goose-fuzz": {
    "url": "https://github.com/rekanalar/goose-fuzz",
    "status": "archived",
    "snapshot": "da6fa7d8e37a43e01f946289283c6f1529fc3709",
    "last_visit": "2026-12-22T12:46:12Z",
    "checked_at": "2026-12-23T12:22:58Z"
+  },
+  "rekanalar-goose-glob": {
+   "url": "https://github.com/rekanalar/goose-glob",
+   "status": "pending",
+   "requested_at": "2026-12-27T11:51:31Z",
+   "checked_at": "2026-12-27T11:51:31Z"
+  },
+  "rekanalar-goose-iso8583": {
+   "url": "https://github.com/rekanalar/goose-iso8583",
+   "status": "pending",
+   "requested_at": "2026-12-27T11:51:33Z",
+   "checked_at": "2026-12-27T11:51:33Z"
   },
   "rekanalar-goose-otp": {
    "url": "https://github.com/rekanalar/goose-otp",
@@ -726,6 +824,11 @@
    "last_visit": "2026-12-22T12:47:34Z",
    "checked_at": "2026-12-23T12:22:59Z",
    "refresh_requested_at": "2026-12-23T12:22:59Z"
+  },
+  "sahersec-almap": {
+   "url": "https://github.com/SaherSec/Almap",
+   "status": "none",
+   "checked_at": "2026-12-27T11:51:15Z"
   },
   "sorins-gslib": {
    "url": "https://github.com/SorinS/gslib",
